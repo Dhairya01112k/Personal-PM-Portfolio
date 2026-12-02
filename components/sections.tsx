@@ -118,14 +118,20 @@ export function Work() {
                     </span>
                   ))}
                 </div>
-                <div className="mt-5 flex gap-4 text-sm">
-                  <a href={p.liveUrl} {...externalProps(p.liveUrl)} className="text-green-400 hover:underline">
-                    Read case study →
-                  </a>
-                  <a href={p.codeUrl} {...externalProps(p.codeUrl)} className="text-zinc-400 hover:text-green-400">
-                    Code ↗
-                  </a>
-                </div>
+                {(p.liveUrl || p.codeUrl) && (
+                  <div className="mt-5 flex gap-4 text-sm">
+                    {p.liveUrl && (
+                      <a href={p.liveUrl} {...externalProps(p.liveUrl)} className="text-green-400 hover:underline">
+                        Read case study →
+                      </a>
+                    )}
+                    {p.codeUrl && (
+                      <a href={p.codeUrl} {...externalProps(p.codeUrl)} className="text-zinc-400 hover:text-green-400">
+                        Code ↗
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
             </article>
           ))}
@@ -220,6 +226,7 @@ export function Experience() {
             {headings.experienceResume}
           </a>
         )}
+        {leadership.length > 0 && (
         <div className="mt-12">
           <SectionLabel>Leadership</SectionLabel>
           <h2 className="mt-3 text-2xl font-extrabold sm:text-3xl">
@@ -238,6 +245,7 @@ export function Experience() {
             ))}
           </div>
         </div>
+        )}
       </div>
     </section>
   );

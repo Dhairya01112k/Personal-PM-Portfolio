@@ -36,8 +36,10 @@ function answer(q: string): string {
   if (has("experience", "worked", "company", "job", "career", "role")) {
     return `Experience:\n` +
       experience.map((e) => `• ${e.role} @ ${e.company} (${e.period})`).join("\n") +
-      `\nLeadership:\n` +
-      leadership.map((l) => `• ${l.role} @ ${l.org} (${l.period})`).join("\n");
+      (leadership.length
+        ? `\nLeadership:\n` +
+          leadership.map((l) => `• ${l.role} @ ${l.org} (${l.period})`).join("\n")
+        : "");
   }
   if (has("education", "study", "studied", "college", "university", "degree", "school")) {
     return `Education:\n` + education.map((e) => `• ${e.school} — ${e.detail} (${e.period})`).join("\n");

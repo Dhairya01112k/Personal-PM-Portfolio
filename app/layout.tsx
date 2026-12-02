@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Alex Verma — PM & AI Builder",
+  title: "Dhairya Mahajan — Associate Product Manager",
   description:
-    "Product Manager and AI builder crafting products that ship. Roadmaps, experiments, and AI systems in production.",
+    "Associate Product Manager building APIs, B2B SaaS and payments for battery-swapping fleets, plus AI prototypes.",
 };
 
 export default function RootLayout({

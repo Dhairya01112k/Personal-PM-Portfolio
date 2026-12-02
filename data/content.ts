@@ -1,77 +1,75 @@
 /* ============================================================
-   ★ EDIT THIS FILE TO MAKE THE SITE YOURS ★
-   Every dummy value below is marked with REPLACE.
-   Fill in your real details, run `npm run dev`, done.
+   Site content. Source of truth for these details: ../about-me
    ============================================================ */
 
 export const profile = {
-  name: "Alex Verma", // REPLACE: your full name
-  firstName: "Alex", // REPLACE
-  handle: "alex_verma", // REPLACE: lowercase terminal handle
-  role: "Product Manager & AI Builder", // REPLACE
-  location: "Bengaluru, India · IST", // REPLACE
+  name: "Dhairya Mahajan",
+  firstName: "Dhairya",
+  handle: "dhairya_mahajan",
+  role: "Associate Product Manager",
+  location: "Pune, India · IST",
   version: "v1.0.0",
-  initials: "AV", // REPLACE: avatar initials
+  initials: "DM",
 
-  heroKicker: "Hi, Alex here!", // REPLACE
-  heroTitleA: "I build AI products",
+  heroKicker: "Hi, Dhairya here!",
+  heroTitleA: "I build products",
   heroTitleB: "that ship!",
   heroIntro:
-    "I work at the intersection of product strategy and AI engineering — turning fuzzy problems into shipped products. Discovery, PRDs, experiments, agents, evals, whatever the outcome calls for.", // REPLACE
+    "I'm an Associate Product Manager at BatteryPool and the sole PM on a battery-swapping platform for 2W and 3W fleets. I own APIs, payments and access systems end to end, from requirements to release.",
   heroSub:
-    "Four years taking B2B SaaS products from 0→1 and 1→N, now building AI-native products and shipping side projects in public. Still discovering, still shipping.", // REPLACE
+    "Computer engineering background (Thapar B.Tech-MBA). Before BatteryPool, I led CRM, pricing and onboarding work at Shipway. I also prototype AI ideas on the side.",
 
-  email: "alex.verma@example.com", // REPLACE
-  github: "https://github.com/your-handle", // REPLACE
-  githubLabel: "github.com/your-handle", // REPLACE
-  linkedin: "https://www.linkedin.com/in/your-handle", // REPLACE
-  linkedinLabel: "linkedin.com/in/your-handle", // REPLACE
-  resumeUrl: "", // REPLACE: drop resume.pdf into /public, then set "/resume.pdf" (resume links stay hidden while empty)
+  email: "dhairyamahajan07@gmail.com",
+  github: "https://github.com/Dhairya01112k",
+  githubLabel: "Github",
+  linkedin: "https://www.linkedin.com/in/dhairya-mahajan-420062193",
+  linkedinLabel: "Linkedin",
+  resumeUrl: "", // drop resume.pdf into /public, then set "/resume.pdf" (resume links stay hidden while empty)
 };
 
 export const assistant = {
-  name: "Nova", // REPLACE: your AI assistant's name
+  name: "Zephyr",
   tagline:
-    "Every great builder has a copilot. I built my own Nova. This portfolio is an AI project — she's in the bottom right, ask her anything.",
+    " Every great builder has a claude. Meet Zephyr, my portfolio's assistant. It's in the bottom right, ask it anything about me.",
 };
 
-// Logo text used in the banner, navbar and footer, e.g. "nova_with_alex"
+// Logo text used in the banner, navbar and footer, e.g. "zephyr_with_dhairya"
 export const brand = `${assistant.name.toLowerCase().replace(/\s/g, "_")}_with_${profile.firstName.toLowerCase()}`;
 
 export const terminal = {
   stack: [
-    "discovery · prds · roadmaps",
-    "experiments · amplitude · sql",
-    "openai · langchain · rag",
-    "nextjs · typescript · python",
+    "prds · roadmaps · scrum",
+    "rest-apis · webhooks · access-control",
+    "sql · python · power-bi",
+    "jira · figma · postman · git",
   ],
-  projects: ["insight-copilot/", "onboard-iq/", "churn-sense/", "prompt-play/"],
-  status: "discovering · open to PM roles",
+  projects: ["driver-payment-qr/", "fleet-saas/", "hubspot-crm/", "inspection-app/"],
+  status: "building @ batterypool · pune",
 };
 
 // What the chatbot says when asked about skills / stack / tools
 export const skillsSummary =
-  "discovery → delivery → AI: PRDs, roadmaps, A/B testing, SQL, Amplitude/Mixpanel, Figma, plus OpenAI, LangChain, RAG, agents and evals — with Next.js/TypeScript/Python for building."; // REPLACE
+  "product strategy, roadmaps, PRDs and Agile/Scrum, plus REST APIs, webhooks and system design, with SQL, Python, GA4, Amplitude, Power BI, JIRA, Figma and Postman day to day.";
 
 export const marqueeSkills = [
-  "PRDs",
+  "PRDS",
   "ROADMAPS",
-  "A/B TESTING",
+  "SCRUM",
+  "REST APIS",
+  "WEBHOOKS",
+  "ACCESS-BASED CONTROL",
   "SQL",
-  "AMPLITUDE",
-  "MIXPANEL",
-  "FIGMA",
-  "NOTION",
-  "OPENAI",
-  "LANGCHAIN",
-  "RAG",
-  "AGENTS",
-  "EVALS",
   "PYTHON",
-  "NEXT.JS",
-  "TYPESCRIPT",
-  "POSTHOG",
-  "LAUNCHDARKLY",
+  "OPENCV",
+  "A/B TESTING",
+  "GA4",
+  "AMPLITUDE",
+  "POWER BI",
+  "JIRA",
+  "FIGMA",
+  "POSTMAN",
+  "HUBSPOT",
+  "RAZORPAY",
 ];
 
 export const about = {
@@ -79,21 +77,21 @@ export const about = {
   headingB: "builder,",
   headingC: "shipper,",
   headingD: "learner.",
-  meta: ["B2B SaaS · 4 yrs", "AI-native products", "0→1 & 1→N"], // REPLACE
+  meta: ["B2B SaaS · APIs · Payments", "Battery swapping & mobility", "Thapar B.Tech-MBA"],
   paragraphs: [
-    "I spent four years as a Product Manager at B2B SaaS companies, owning onboarding, analytics and growth surfaces used by thousands of teams. The pattern I kept seeing was the same: smart users drowning in dashboards, doing repetitive sense-making work that a well-designed AI product could handle.",
-    "So I started building. First at work: an AI insights copilot that cut weekly reporting effort by 35% across 200+ accounts. Then on my own time: onboarding experiment engines, churn predictors and prompt playgrounds. Live products with real users, not slideware.",
-    "What I care about: outcomes over outputs. Discovery before delivery. Instrumentation from day one. Evals before vibes. Products that behave at 3am without a human in the loop.",
+    "I studied computer engineering and an MBA in business analytics and finance at Thapar, then moved into product. I started at ProSessed.com and Convertway, spent time at Shipway leading CRM, pricing and onboarding work, and now I'm an Associate Product Manager at BatteryPool in Pune.",
+    "At BatteryPool I'm the sole PM on a battery-swapping and mobility platform across 2W and 3W vehicles. I own 15+ quarterly initiatives for 3,000+ drivers and 25+ fleet and enterprise customers, including a B2B SaaS platform with reusable REST APIs, a QR-based driver payment solution, and access-based control for the SaaS platform.",
+    "I want to be a PM who knows the tech: APIs, systems, workflows, analysis and root causes. Someone who gets things done at MVP or prototype level, carries them through to end users, and stays close to those users.",
   ],
   interests:
-    "Outside roadmaps, I mentor aspiring PMs, run product teardown workshops and write about building AI products. I also host a monthly AI-builders meetup and demo whatever I shipped that month.",
+    "Interests: data science, AI/ML products, generative AI and LLMs, data-driven product development, fintech and growth strategy. I've also built a few things on my own, from an AI virtual try-on system to a cheque-processing API.",
 };
 
 export const stats = [
-  { value: "4+", label: "Years in product" }, // REPLACE
-  { value: "12+", label: "Products shipped" }, // REPLACE
-  { value: "40K+", label: "Users reached" }, // REPLACE
-  { value: "+18%", label: "Avg. activation lift" }, // REPLACE
+  { value: "15+", label: "Quarterly initiatives owned" },
+  { value: "3,000+", label: "Drivers served" },
+  { value: "25+", label: "Fleet & enterprise customers" },
+  { value: "95%+", label: "Driver QR transaction success" },
 ];
 
 export type Project = {
@@ -109,168 +107,155 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  // REPLACE each project with your own
   {
-    title: "Insight Copilot",
-    category: "AI Product",
+    title: "Driver Payment QR",
+    category: "Payments · BatteryPool",
     year: "2026",
     description:
-      "Natural-language analytics copilot for non-technical users. Ask a question in English, get a chart, a SQL-backed answer and a one-line takeaway — with guardrails and evals at every step.",
-    metricLabel: "Time-to-insight",
-    metricValue: "−35%",
-    tags: ["Python", "FastAPI", "OpenAI", "React", "Postgres", "+1"],
-    liveUrl: "#work",
-    codeUrl: "https://github.com/your-handle",
+      "An alternative payment method for 3W drivers: buy subscriptions and pay daily unpaid rental by QR. Includes daily, weekly and monthly EMI options for underprivileged Lease-to-Own drivers. I led it from requirements to launch across product, engineering and testing.",
+    metricLabel: "Transaction success",
+    metricValue: "95%+",
+    tags: ["Payments", "QR", "EMI", "Lease-to-Own", "3W"],
+    liveUrl: "",
+    codeUrl: "",
   },
   {
-    title: "OnboardIQ",
-    category: "Growth · Experiments",
-    year: "2025",
+    title: "Fleet B2B SaaS Platform",
+    category: "B2B SaaS · BatteryPool",
+    year: "2026",
     description:
-      "Onboarding experiment engine. Personalized checklists, empty states and lifecycle nudges, shipped as 11 sequenced A/B tests with activation as the North Star.",
-    metricLabel: "Activation lift",
-    metricValue: "+18%",
-    tags: ["Next.js", "Amplitude", "LaunchDarkly", "PostHog", "+1"],
-    liveUrl: "#work",
-    codeUrl: "https://github.com/your-handle",
+      "A multi-modular SaaS platform that gives fleets a product to use and control drivers, batteries and reporting, backed by reusable REST APIs to monitor drivers, batteries and swap-station operations.",
+    metricLabel: "Customer integrations",
+    metricValue: "15+",
+    tags: ["B2B SaaS", "REST APIs", "Webhooks", "Access-Based Control"],
+    liveUrl: "",
+    codeUrl: "",
   },
   {
-    title: "ChurnSense",
-    category: "ML · Retention",
-    year: "2025",
-    description:
-      "Churn-risk scoring plus a win-back workflow for CS. Risk tiers sync to the CRM daily; playbooks trigger automatically before renewal windows close.",
-    metricLabel: "Logo churn",
-    metricValue: "−12%",
-    tags: ["Python", "scikit-learn", "dbt", "HubSpot", "+1"],
-    liveUrl: "#work",
-    codeUrl: "https://github.com/your-handle",
-  },
-  {
-    title: "PromptPlay",
-    category: "Internal Tool",
+    title: "HubSpot CRM Integration",
+    category: "Integration · Shipway",
     year: "2024",
     description:
-      "Internal prompt playground with versioned prompts, side-by-side model comparison and human-rating queues — the eval harness the whole team actually uses.",
-    metricLabel: "Team adoption",
-    metricValue: "30+ weekly users",
-    tags: ["TypeScript", "Next.js", "LangChain", "SQLite", "+1"],
-    liveUrl: "#work",
-    codeUrl: "https://github.com/your-handle",
+      "Led a bidirectional data sync between the product and HubSpot, with automated workflow triggers, so Sales, KAM and RevOps work from one view of every merchant lead.",
+    metricLabel: "Daily signups, one source of truth",
+    metricValue: "200+",
+    tags: ["HubSpot", "CRM", "Workflow automation", "Sales · KAM"],
+    liveUrl: "",
+    codeUrl: "",
+  },
+  {
+    title: "Inspection Scheduling App",
+    category: "ERP · ProSessed.com",
+    year: "2024",
+    description:
+      "Product strategy, roadmap, go-to-market and post-launch analytics for an ERP-customized inspection scheduling app used across industry verticals. Ran 5+ targeted social campaigns and used analytics to fix user friction points.",
+    metricLabel: "Shorter scheduling time",
+    metricValue: "−15%",
+    tags: ["ERP customization", "GTM", "Analytics", "Roadmap"],
+    liveUrl: "",
+    codeUrl: "",
   },
 ];
 
 export const education = [
-  // REPLACE
   {
-    school: "Indian Institute of Management Bangalore",
-    detail: "General Management Programme · Product & Strategy",
-    period: "2023 — 2024 · Bengaluru, India",
-    status: "Certificate",
-    initials: "IIM",
+    school: "Thapar University",
+    detail:
+      "B.Tech-MBA (Dual Degree) · Computer Engineering (Data Science) + MBA in Business Analytics & Finance · CGPA 8.8 / 8.4",
+    period: "2019 — 2024 · Patiala, India",
+    status: "Dual Degree",
+    initials: "TU",
   },
   {
-    school: "Visvesvaraya Technological University",
-    detail: "B.E. Computer Science · 8.9 / 10",
-    period: "2015 — 2019 · Karnataka, India",
-    status: "B.E.",
-    initials: "VTU",
+    school: "Google & IBM",
+    detail: "Google Advanced Data Analytics · IBM Data Analyst",
+    period: "Professional Certificates",
+    status: "Certificates",
+    initials: "G·I",
   },
 ];
 
 export const experience = [
-  // REPLACE
   {
-    company: "Northwind SaaS",
-    role: "Senior Product Manager · Growth & AI",
-    period: "2023 — Present · Bengaluru, India",
+    company: "BatteryPool",
+    role: "Associate Product Manager",
+    period: "Apr 2026 — Present · Pune, India",
     status: "Current",
-    initials: "NW",
+    initials: "BP",
   },
   {
-    company: "Acme Analytics",
-    role: "Product Manager · Onboarding & Activation",
-    period: "2021 — 2023 · Remote",
-    status: "2 yrs",
-    initials: "AA",
+    company: "Shipway",
+    role: "Associate Product Manager",
+    period: "Jul 2024 — Mar 2026 · Gurugram, India",
+    status: "Past",
+    initials: "SW",
   },
   {
-    company: "Startup Studio",
-    role: "Associate PM Intern",
-    period: "2020 — 2021 · Bengaluru, India",
-    status: "1 yr",
-    initials: "SS",
+    company: "Convertway (part of Shipway)",
+    role: "Associate Product Manager",
+    period: "Jan 2024 — Jul 2024 · Remote",
+    status: "6 mo",
+    initials: "CW",
+  },
+  {
+    company: "ProSessed.com",
+    role: "Founder's Office",
+    period: "Jan 2024 — Jul 2024 · Remote",
+    status: "6 mo",
+    initials: "PS",
   },
 ];
 
-export const leadership = [
-  // REPLACE
-  {
-    org: "AI Builders Meetup",
-    role: "Organizer & Host",
-    period: "2024 — Present · Bengaluru",
-    status: "Current",
-    initials: "AI",
-  },
-  {
-    org: "PM Mentorship Circle",
-    role: "Mentor · 25+ mentees",
-    period: "2022 — Present · Remote",
-    status: "Ongoing",
-    initials: "PM",
-  },
-];
+// No leadership entries yet. The section stays hidden while this is empty.
+export const leadership: {
+  org: string;
+  role: string;
+  period: string;
+  status: string;
+  initials: string;
+}[] = [];
 
 export const beyond = [
-  // REPLACE
   {
-    period: "2024 — Present",
-    title: "Meetup Organizer",
-    subtitle: "Community | AI Builders Monthly",
+    period: "Aug 2021 — Aug 2022",
+    title: "FACTORS",
+    subtitle: "AI · Virtual Try-On",
     description:
-      "Run a 400-member monthly meetup for AI builders — live demos, teardown nights and ship-showcases. 12 editions and counting, with talks from PMs, founders and researchers.",
-    initials: "M",
+      "Led end-to-end product development of an AI virtual try-on system with ML engineers: U2-Net with self-correction human parsing, a full-stack web app and fit-adjustment modules. 93.4% prediction accuracy.",
+    initials: "F",
   },
   {
-    period: "2025",
-    title: "Hackathon Finalist",
-    subtitle: "Building | National AI Hackathon",
+    period: "Aug 2022 — Oct 2022",
+    title: "ChecQPro",
+    subtitle: "Computer Vision | Cheque Processing",
     description:
-      "Built a voice-first PRD assistant in 48 hours with a team of four. Top-5 finish out of 200+ teams. The demo crashed once on stage; the recovery got the bigger applause.",
-    initials: "H",
+      "Built an automated cheque processing system with OpenCV, deep learning, OCR and a Flask API for real-time validation and fraud detection. 90%+ accuracy in feature extraction and validation.",
+    initials: "C",
   },
   {
-    period: "2023 — Present",
-    title: "Teardown Writer",
-    subtitle: "Content | Product Breakdowns",
+    period: "Jun 2023 — Jul 2023",
+    title: "Geospatial Risk Analysis",
+    subtitle: "Data | GeoPandas · Folium",
     description:
-      "Write public teardowns of onboarding flows, pricing pages and AI features. 20+ essays, 50K+ reads — my activation teardown is still the most-shared post I've written.",
-    initials: "W",
-  },
-  {
-    period: "2022",
-    title: "Guest Lecturer",
-    subtitle: "Teaching | Product 101",
-    description:
-      "Guest lectures on discovery and experimentation for B-school product clubs. Known for live PRD critiques and the mantra: fall in love with the problem, not your roadmap.",
-    initials: "T",
+      "Built an earthquake risk platform with spatial correlation analysis and a multi-factor risk assessment. Flagged Tokyo, Osaka and Kanagawa as critical regions for infrastructure reinforcement.",
+    initials: "G",
   },
 ];
 
 export const contact = {
   headingA: "Koffee with",
-  headingB: "Alex?", // REPLACE
+  headingB: "Dhairya?",
   intro: "Think we could have an interesting convo? Hit me up.",
-  sub: "Open to PM roles, advising, hackathon teams — or just a good rant about onboarding flows!",
+  sub: "Happy to talk product, APIs, payments or AI, or just a good rant about onboarding flows!",
 };
 
 export const headings = {
-  work: "Products I've shipped, live and open.",
-  education: "Where I'm learning the craft.",
+  work: "Products I've led and shipped.",
+  education: "Where I learned the craft.",
   experience: "Where I've done the work.",
   experienceResume: "For the detailed bullet-point version, grab the resume ↓",
   leadership: "And where I've led people.",
-  beyond: "Leadership in action!",
+  beyond: "Things I've built on my own.",
   footer: "Kudos on making it to the end!",
 };
 
